@@ -13,3 +13,19 @@ helps your ride, you can support its development on Ko-fi:
 
 Support is entirely optional — every feature works the same without it,
 and there is no account, paywall or telemetry attached to it.
+
+## Other QR codes
+
+Prefer not to use Ko-fi? These are bundled in the app too (**More → Support TVSRide**):
+
+**UPI**
+
+<img src="https://raw.githubusercontent.com/athulkrishna2015/TVSRideCompanion/master/docs/support/upi-qr.jpg" alt="UPI QR code" width="180">
+
+**Bitcoin (BTC)**
+
+<img src="https://raw.githubusercontent.com/athulkrishna2015/TVSRideCompanion/master/docs/support/bitcoin-qr.jpg" alt="Bitcoin QR code" width="180">
+
+**Ethereum on Base (ETH)** — Base network only. Check the network before sending; assets on the wrong network can be lost.
+
+<img src="https://raw.githubusercontent.com/athulkrishna2015/TVSRideCompanion/master/docs/support/ethereum-base-qr.jpg" alt="Ethereum Base QR code" width="180">
