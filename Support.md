@@ -13,3 +13,7 @@ helps your ride, you can support its development on Ko-fi:
 
 Support is entirely optional — every feature works the same without it,
 and there is no account, paywall or telemetry attached to it.
+
+You can also support through [GitHub Sponsors](https://github.com/sponsors/athulkrishna2015).
+Inside the app (**More → Support TVSRide**) you will also find UPI,
+Bitcoin and Ethereum-on-Base QR codes.
