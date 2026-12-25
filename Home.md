@@ -9,13 +9,15 @@ servers, no telemetry upload.
   Organic Maps, Waze, …) onto the cluster display.
 - **In-app navigation** on OpenStreetMap with route guidance spoken and
   mirrored to the cluster — now with **multiple stops**, free **map
-  rotation**, and a **preview fly-to** when you pick a place.
+  rotation** with a **north-up lock**, an independent **map dark mode**,
+  and a **preview fly-to** when you pick a place.
 - **Live telemetry**: speed, odometer, fuel, trip, engine temperature,
   service status.
 
 ## Start here
 
-1. [Getting Started](Getting-Started) — install, permissions, first connect.
+1. [Getting Started](Getting-Started) — install, the first-run intro,
+   permissions, first connect.
 2. [Navigation](Navigation) — mirroring your maps app, and in-app navigation
    with stops.
 3. [Map and OpenStreetMap](Map-and-OpenStreetMap) — rotate, compass, scale

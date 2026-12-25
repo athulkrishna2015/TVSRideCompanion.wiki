@@ -16,7 +16,13 @@ the [*Build, test and release* workflow runs](https://github.com/athulkrishna201
 
 ## First launch
 
-The app asks for its permissions **up front, in one sequence**:
+Before any prompt, a short intro screen explains the three things
+first-time riders trip over: why permissions are asked, how to put the
+scooter into BT pair mode, and where the log lives if something fails.
+Tap **Continue** and the permission sequence starts. You can re-open
+the intro any time from **More → Help**.
+
+The app then asks for its permissions **up front, in one sequence**:
 
 - Bluetooth (scan + connect) — without it, nothing works.
 - Precise location (coarse + fine as a pair on Android 12+) — needed for
@@ -39,13 +45,22 @@ screen off.
 ## Connecting to your scooter
 
 1. Ignition on, cluster awake.
-2. **More → Connection → Scan** (or the Connect card on Home).
-3. The cluster appears by its advertised name (`TVSBT…`). Leave
+2. Put the cluster in pair mode: hold the **MODE** button for about
+   5 seconds until the cluster screen reads **BT Pair**. Pair mode is a
+   state on the scooter — the phone cannot enter it for you, and the
+   steps below only work while the cluster shows it. (Disconnecting and
+   reconnecting the battery also forces pair mode.)
+3. **More → Connection → Scan** (or the Connect card on Home).
+4. The cluster appears by its advertised name (`TVSBT…`). Leave
    **Only SmartXonnect** off — the cluster advertises no service UUID, so
    a filtered scan finds nothing.
-4. Tap the device. If the model guess looks wrong, pick your model
+5. Tap the device. If the model guess looks wrong, pick your model
    (Ntorq 125 is the default); your choice is remembered per scooter.
-5. The app connects and remembers the address. From then on it
+6. First time only: tap **Pair with this scooter**, then **Connect**.
+   If pairing fails, the card on the Scan screen shows a one-line
+   reason — note it down for a bug report (see
+   [Troubleshooting](Troubleshooting)).
+7. The app connects and remembers the address. From then on it
    **reconnects directly on launch** without scanning.
 
 ## No scooter handy? Test with the simulator

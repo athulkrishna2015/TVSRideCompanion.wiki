@@ -50,11 +50,17 @@ off-route, rerouting refetches only the stops you have not reached yet.
 
 - **Two-finger rotate** turns the map freely; your angle sticks.
 - The **compass pill** on the right rail shows the live orientation
-  (`123° N`) — tap it to snap back to north-up.
+  (`123° N`). Tap it to toggle **north-up lock**: the label flips
+  between Heading-up and North-up and the map holds 0°. Tap again to
+  release back to heading-up (or your manual angle). The lock persists
+  across sessions.
 - **Menu → Rotate map 15°** nudges the angle without gestures.
-- While following during navigation the map is heading-up; the recenter
-  button (◎) re-engages follow and auto-rotation. Panning the map turns
-  follow off without resetting your angle.
+- While following during navigation the map is heading-up unless the
+  north-up lock is on; the recenter button (◎) re-engages follow and
+  auto-rotation. Panning the map turns follow off without resetting
+  your angle.
+- **Map dark mode**: the moon toggle on the right rail darkens the map
+  tiles independently of the app theme, and remembers your choice.
 
 ### Map links from other apps
 

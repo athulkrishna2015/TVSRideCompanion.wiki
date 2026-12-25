@@ -8,8 +8,10 @@ The in-app map is built on [osmdroid](https://github.com/osmdroid/osmdroid)
 | Feature | Where |
 | :--- | :--- |
 | Two-finger rotate | pinch-twist gesture on the map |
-| Rotate ±15° / north-up reset | map Menu, or the compass pill |
+| Rotate ±15° | map Menu |
+| North-up lock | tap the compass pill (label flips Heading-up / North-up) |
 | Compass (live orientation) | right rail (`123° N`) |
+| Map dark mode | moon toggle on the right rail — independent of app theme |
 | Scale bar | bottom-left of the map |
 | Heading-up follow | during navigation (recenter ◎ re-engages) |
 | Multiple stops | search **+ Stop**, map tap/long-press pin prompt |
